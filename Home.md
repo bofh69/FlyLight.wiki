@@ -6,13 +6,6 @@ This is just a page of random notes right now.
 * Manage the config via a web page.
 * Add forever.
 * Move the config to a local-only copy.
-* Add the rest of the lamp-API to the lampController module.
-* Rename lampController to miLightController.
-* Add a rgbMiLightController for the rgb-protocol.
-* Add a rgbwMiLightController for the rgbw-protocol.
-* Add an outputFactory to chose the right lamp-controller.
-* Move the clientraw.txt reading to its own module.
-* Add the input handling to a factory, being able to choose from different input sources.
 * Add some unit tests.
 * Add a better web page.
 * Add the ability to be a source for IFTTT.
